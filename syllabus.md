@@ -41,13 +41,13 @@ _Upon completing this course, the student will be able to..._
 _The topics and schedule are subject to change as needed.   
 Assignments are announced in class and posted to our GitHub Wiki each week._  
 
-**WEEK 1: 1/17 + 1/19**   
+**WEEK 1: 1/16 + 1/18**   
 TOPIC   
 * Introductions    
 * What is Physical Computing?   
 * Early Art Machines, Automata
 
-**WEEK 2: 1/24 + 1/26**   
+**WEEK 2: 1/23 + 1/25**   
 TOPIC     
 * Electricity Primer   
 * Animatronics, Autonomatronics, Robots
@@ -58,7 +58,7 @@ TECHNIQUE
 * Introducing electrical components and switches  
 * Using a multimeter
   
-**WEEK 3: 1/31 + 2/2**   
+**WEEK 3: 1/30 + 2/1**   
 TOPIC     
 * Connecting the Digital and Physical  
 * Lighting Up    
@@ -72,7 +72,7 @@ TECHNIQUE
 * Programming with Arduino: conditions, variables, functions, loops, flow    
 * Addressable LEDs: control, pattern, timing
   
-**WEEK 4: 2/7 + 2/9**   
+**WEEK 4: 2/6 + 2/8**   
 TOPIC     
 * Sensitive Sculptures: Working with Sensors      
   
@@ -81,7 +81,7 @@ TECHNIQUE
 * Reading and sending serial data    
 * Sending data from Arduino to Processing
   
-**WEEK 5: 2/14 + 2/16**   
+**WEEK 5: 2/13 + 2/15**   
 TOPIC      
 * Moving and Making Noise: Analogue Output with Motors, Tone, and More
   
@@ -92,7 +92,7 @@ TECHNIQUE
 * Working with Arduino libraries  
 * Serial continued: Sending data from Processing to Arduino
     
-**WEEK 6: 2/21 + 2/23**     
+**WEEK 6: 2/20 + 2/22**     
  TOPIC     
 * Uncertain Sculptures. Unpredictable Machines.
 * Serial Communication, Continued    
@@ -104,25 +104,25 @@ TECHNIQUE
 * Serial handshaking   
 * Strategies in Uncertainty: Conditional Structures and randomization
 
-**WEEK 7: 2/28 + 3/2**     
+**WEEK 7: 2/27 + 3/1**     
 TOPIC   
 * Review Week + Special Topics Related to Midterm Projects   
   
 TECHNIQUE      
 * TBD  
   
-**WEEK 8: 3/7 + 3/9**   (MIDTERM PROJECTS DUE)**   
+**WEEK 8: 3/6 + 3/8**   (MIDTERM PROJECTS DUE)**   
 Midterm presentations / critiques          
   
 *** **SPRING BREAK** ***  
   
-**WEEK 9: 3/21 + 3/23**   
+**WEEK 9: 3/20 + 3/22**   
 TOPIC   
 * Project Iteration Week  
 * Special Topics related to Iterations   
 
   
-**WEEK 10: 3/28 + 3/30**   
+**WEEK 10: 3/27 + 3/29**   
 TOPIC   
 * Project Iteration Presentations / Critiques   
 * Communication Protocols: RF and NFC
@@ -130,7 +130,7 @@ TOPIC
 TECHNIQUE    
 * Working with NFC tags: reading, writing, implementing    
   
-**WEEK 11: 4/4 + 4/6**   
+**WEEK 11: 4/3 + 4/5**   
 TOPIC    
 * Design Mission: Multi-Sensor Implementation 
 * Communication Protocols: Wifi, Ethernet, Bluetooth 
@@ -138,14 +138,14 @@ TOPIC
 TECHNIQUE    
 * Serial Strategies   
   
-**WEEK 12: 4/11 + 4/13**   
+**WEEK 12: 4/10 + 4/12**   
 TOPIC   
 * TBD related to final projects
   
 TECHNIQUE    
 * TBD related to final projects  
   
-**WEEK 13: 4/18 + 4/20**   
+**WEEK 13: 4/17 + 4/19**   
 TOPIC   
 * TBD related to final projects    
 * Tech Demo/Presentations 
@@ -153,15 +153,18 @@ TOPIC
 TECHNIQUE    
 * TBD related to final projects 
   
-**WEEK 14: 4/25 + 4/27**   
+**WEEK 14: 4/24 + 4/26**   
 TOPIC   
 * TBD related to final projects 
   
 TECHNIQUE    
 *  TBD related to final projects    
   
-**WEEK 15: 5/2 + 5/4  (FINAL PROJECTS DUE)**      
+**WEEK 15: [5/1 NO CLASS] + 5/3  (FINAL PROJECTS DUE?)**      
 * Final Project Presentations and Critiques    
+
+**WEEK 16: 5/8  (FINAL PROJECTS DUE)**      
+* Final Project Presentations and Critiques  
   
   
 ## REQUIRED TEXT AND MATERIALS  
