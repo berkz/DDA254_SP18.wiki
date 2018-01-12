@@ -1,7 +1,7 @@
-### Required tools and materials:  
+### Required tools and materials:    
+
 Adafruit ARDX - v1.3 Experimentation Kit for Arduino (Uno R3): https://www.adafruit.com/product/170    
-Or self-assembled kit including the same components.    
-  
+Or self-assembled kit including the same components.      
 
 ### Recommended tools and materials:  
 _Some specific product recommendations, if ordering all from Adafruit:_     
