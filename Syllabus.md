@@ -186,9 +186,9 @@ Or self-assembled kit including the same components.
 
   
 ## RECOMMENDED MATERIALS      
-* Recommended tools and materials: Wire stripper/cutter, 4” Needle-nose pliers, Multimeter, Magnifying glass, Xacto knife, Electrical tape, Hook Up Wire 22 AWG Solid Core (red, black, and at least one other color), alligator clips, female/female jumper wires. Soldering stuff: 15-30-watt soldering iron & stand, lead-free solder, heat-shrinkable tubing. 9V DC 1000mA power supply. Other handy stuff: zip ties, velcro, hot glue, other adhesives. See under [Product Recommendations](https://github.com/berkz/DDA254/wiki/Product-Recommendations) on the Wiki for specific ordering recommendations.
+* Recommended tools and materials: Wire stripper/cutter, 4” Needle-nose pliers, Multimeter, Magnifying glass, Xacto knife, Electrical tape, Hook Up Wire 22 AWG Solid Core (red, black, and at least one other color), alligator clips, female/female jumper wires. Soldering stuff: 15-30-watt soldering iron & stand, lead-free solder, heat-shrinkable tubing. 9V DC 1000mA power supply. Other handy stuff: zip ties, velcro, hot glue, other adhesives. See under [Product Recommendations](https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations) on the Wiki for specific ordering recommendations.
 
-* See under [resources](https://github.com/berkz/DDA254/wiki/Resources) on the Wiki for additional recommended books and other potentially helpful materials.      
+* See under [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources) on the Wiki for additional recommended books and other potentially helpful materials.      
     
 
 ## GRADING  
@@ -215,15 +215,19 @@ Late and incomplete work will receive a deduction of one letter grade per week a
   
 ### ATTENDANCE AND PARTICIPATION  
   
-Students are expected to attend all classes, except in cases of emergency, grave illness, religious commitment, or pre-planned academic event or exhibition. In the case of a planned absence, notify your instructor ahead of time. For all other absences and late arrivals, inform your instructor ASAP by email.
+Students are expected to attend all classes, except in cases of emergency, grave illness, religious commitment, or pre-planned academic event or exhibition. In the case of a planned absence, notify your instructor ahead of time. For all other absences, inform your instructor ASAP by email.  
 
 For any absence, it is the student’s responsibility to inquire with classmates for notes, make up any exercises completed in class, and to complete impending assignments.    
 
-Institute policy states that no more than three absences are allowed before the student fails the course. For illnesses, provide documentation whenever possible. Three late arrivals will count as an absence.  
+Institute policy states that no more than three absences are allowed before the student fails the course. For illnesses, provide documentation whenever possible.     
+  
+2 lates = 1 absence. If you are running late, email your instructor.         
 
-_Your participation in the class is vital, not just for your grade, but for the health of the class._ Participation includes completing your work on time, offering thoughtful feedback in critiques, bringing relevant ideas and questions to class discussions, and making positive contributions to the classroom community.    
-   
+_Your participation in the class is vital, not just for your grade, but for the health of the class._ Participation includes arriving to class on time, completing your work on time, offering thoughtful feedback in critiques, bringing relevant ideas and questions to class discussions, and making positive contributions to the classroom community.      
     
+### CRITIQUES  
+Midterm and final project critiques are mandatory. Absence from a critique will result in a deduction of one letter grade for the corresponding project.  
+       
   
 ## ADDITIONAL INSTITUTE POLICIES  
 This course adheres to all academic integrity, plagiarism, computer and network use policies, listed in the bulletin.  
