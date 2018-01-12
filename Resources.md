@@ -1,4 +1,4 @@
-_Please email with additions._
+_Please email with additions!_
 
 **Arduino Resources**   
 Arduino website:  https://www.arduino.cc  
