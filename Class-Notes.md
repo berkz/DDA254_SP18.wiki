@@ -1,0 +1,1 @@
+_This is the spot for class notes: our in-class viewings, lots of links._  
