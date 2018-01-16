@@ -1,5 +1,6 @@
 ### **Get Organized:**   
-Gather/purchase required materials for class.     
+Gather/purchase required materials for class.  
+You will need to bring your Arduino book, kit, tools, etc. to each class starting 1/30.  
   
 ### **Presentation**  (due Thursday, 1/18) 
 For our next class (Thursday), prepare a 10 to 15-minute, informal presentation of your art practice (including digital, traditional, and interactive media).  Select a few works to show us, including recent interactive projects from last semester. Bring in documentation of the selected work or (for smaller, manageable works) the work itself.   
