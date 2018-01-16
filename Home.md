@@ -12,8 +12,6 @@ Here you can find the [class notes](https://github.com/berkz/DDA254_SP18/wiki/Cl
   
 And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).  
   
-[Things to See](https://github.com/berkz/DDA254_SP18/wiki/Things-to-See).  
-  
 [Product Recommendations](https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations).  
 
 ### Assignments:  
