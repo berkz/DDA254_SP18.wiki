@@ -15,7 +15,7 @@ And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).
 [Product Recommendations](https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations).  
 
 ### Assignments:  
-[Week 1 (1.16)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-1--(1.17))    
+[Week 1 (1.16)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-1--(1.16))    
 
   
 ###  Class Repositories:       
