@@ -3,7 +3,7 @@ Gather/purchase required materials for class.
 You will need to bring your Arduino book, kit, tools, etc. to each class starting 1/30.  
   
 ### **Presentation**  (due Thursday, 1/18) 
-For our next class (Thursday), prepare a 10 to 15-minute, informal presentation of your art practice (including digital, traditional, and interactive media).  Select a few works to show us, including recent interactive projects from last semester. Bring in documentation of the selected work or (for smaller, manageable works) the work itself.   
+For our next class (Thursday), prepare a 10 to 15-minute, informal presentation of your art practice (including digital, traditional, and interactive media).  Select a few works to show us, including recent interactive projects from last semester. Bring in documentation of the selected work or (for smaller, manageable works) the work itself.  (Update:  Holly, Jared, Tess, and Anthony present 1/18. Everyone else presents 1/23).     
   
 ### **Read**  (due Tuesday, 1/23)     
 [_Physical Computing's Greatest Hits and Misses_](http://www.tigoe.net/blog/category/physicalcomputing/176/)   
