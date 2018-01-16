@@ -5,8 +5,6 @@
 
 
 Here is the [syllabus](https://github.com/berkz/DDA254_SP18/wiki/Syllabus).  
-
-Here you can download the [readings](https://github.com/berkz/DDA254_SP18/wiki/Readings).  
   
 Here you can find the [class notes](https://github.com/berkz/DDA254_SP18/wiki/Class-Notes).  
   
