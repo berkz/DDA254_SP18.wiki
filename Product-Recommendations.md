@@ -1,6 +1,7 @@
 ### Required tools and materials:    
 
-Adafruit ARDX - v1.3 Experimentation Kit for Arduino (Uno R3): https://www.adafruit.com/product/170    
+Adafruit ARDX - v1.3 Experimentation Kit for Arduino (Uno R3): https://www.adafruit.com/product/170   
+If Adafruit is out, check Solarbotics:  https://solarbotics.com/product/ardx/        
 Or self-assembled kit including the same components.      
 
 ### Recommended tools and materials:  
