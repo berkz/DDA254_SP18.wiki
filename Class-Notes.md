@@ -22,3 +22,21 @@ What is "interactive" vs "reactive" vs "participatory"?
   
 **Automata**   
 [BBC Doc: BBC Mechanical Marvels Clockwork Dreams](https://youtu.be/IqwRui4MXak)    
+  
+  
+## (WEEK 2)   
+**Animatronics**   
+[The Brief Story of Elektro the Smoking Robot and Sparko the Robot Dog (1937)](https://youtu.be/sxGDdwbcfJg)  
+[Another Look at Sparko](https://youtu.be/jW0P9Ify_-c)     
+[Audio-Animatronics at Disney (1988)](https://youtu.be/Sy-hOobt-es)  
+[The Rock-afire Explosion at Showbiz Pizza (1983)](https://youtu.be/8Wu64qoOtnw)   
+  
+**Autonomatronics**  
+[Disney Autonomatronics Demo](https://youtu.be/1aXH3Z_xHnM)    
+  
+**Artists Working with Anim/Autonom-atronics**  
+[Ken Feingold](http://www.kenfeingold.com)    
+[Jordan Wolfson-- Female Figure (2014)](https://youtu.be/mVTDypgmFCM)    
+[Jordan Wolfson-- Colored Sculpture (2016)](https://youtu.be/JestwuC1Cik)      
+ 
+  
