@@ -37,6 +37,8 @@ What is "interactive" vs "reactive" vs "participatory"?
 **Artists Working with Anim/Autonom-atronics**  
 [Ken Feingold](http://www.kenfeingold.com)    
 [Jordan Wolfson-- Female Figure (2014)](https://youtu.be/mVTDypgmFCM)    
-[Jordan Wolfson-- Colored Sculpture (2016)](https://youtu.be/JestwuC1Cik)      
+[Jordan Wolfson-- Colored Sculpture (2016)](https://youtu.be/JestwuC1Cik)       
+  
+[MAKE: Electronics: Learning Through Discovery by Charles Plat, Maker Media, 2009: Chapter 1](https://www.dropbox.com/s/w8leaw6dsp7x83t/MakeElectronics.pdf?dl=0) 
  
   
