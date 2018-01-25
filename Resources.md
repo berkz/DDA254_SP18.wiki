@@ -13,12 +13,17 @@ Learning Processing:  http://learningprocessing.com
 **Electronics Suppliers**     
 Adafruit:  https://www.adafruit.com  
 Spark Fun:  https://www.sparkfun.com    
+Microcenter:  http://www.microcenter.com/  (has NYC store locations)    
 Digi-Key:  http://www.digikey.com  
 Jameco:  http://www.jameco.com
-Mouser:  http://www.mouser.com    
+Mouser:  http://www.mouser.com      
+Solarbotics:  https://solarbotics.com/product/ardx   
+SAEED Studios:  https://www.seeedstudio.com/ARDX-The-starter-kit-for-Arduino-p-1153.html    
+Arrow:  https://www.arrow.com/en/products/110060004/seeed-technology-limited  
+
   
 **Product Recommendations**  
-https://github.com/berkz/DDA254/wiki/Product-Recommendations    
+https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations    
 
 **More Tutorials / Demos**    
 Adafruit:  https://learn.adafruit.com     
