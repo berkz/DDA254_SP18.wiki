@@ -37,8 +37,21 @@ What is "interactive" vs "reactive" vs "participatory"?
 **Artists Working with Anim/Autonom-atronics**  
 [Ken Feingold](http://www.kenfeingold.com)    
 [Jordan Wolfson-- Female Figure (2014)](https://youtu.be/mVTDypgmFCM)    
-[Jordan Wolfson-- Colored Sculpture (2016)](https://youtu.be/JestwuC1Cik)       
+[Jordan Wolfson-- Colored Sculpture (2016)](https://youtu.be/JestwuC1Cik)     
   
+**Today's Robots**  
+[Boston Dynamics: Spot](https://www.bostondynamics.com/spot)    
+[Boston Dynamics: Atlas](https://www.bostondynamics.com/atlas)  
+["Hot Robot At SXSW Says She Wants To Destroy Humans"](https://youtu.be/W0_DPi0PmF0)    
+[And then Sophia Became a Citizen](https://youtu.be/gWxRLA2BWkw)     
+  
+**Electricity Primer**   
+[Principles of Electricity (1945)](https://youtu.be/CH0NyRCpAZ4)    
+  
+**Electricity Lab**  
+["A Potato Battery Can Light Up a Room For Over a Month"](http://www.smithsonianmag.com/innovation/a-potato-battery-can-light-up-a-room-for-over-a-month-180948260/)            
+["Build Your Own Mud Battery..."](https://www.smithsonianmag.com/innovation/kit-mud-battery-wild-ideas-funded-180955095/)   
+["Could Mold Power the Batteries of the Future?"](https://www.smithsonianmag.com/innovation/could-mold-power-batteries-future-180958527/)  
 [MAKE: Electronics: Learning Through Discovery by Charles Plat, Maker Media, 2009: Chapter 1](https://www.dropbox.com/s/w8leaw6dsp7x83t/MakeElectronics.pdf?dl=0) 
  
   
