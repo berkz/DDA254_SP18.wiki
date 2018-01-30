@@ -53,5 +53,10 @@ What is "interactive" vs "reactive" vs "participatory"?
 ["Build Your Own Mud Battery..."](https://www.smithsonianmag.com/innovation/kit-mud-battery-wild-ideas-funded-180955095/)   
 ["Could Mold Power the Batteries of the Future?"](https://www.smithsonianmag.com/innovation/could-mold-power-batteries-future-180958527/)  
 [MAKE: Electronics: Learning Through Discovery by Charles Plat, Maker Media, 2009: Chapter 1](https://www.dropbox.com/s/w8leaw6dsp7x83t/MakeElectronics.pdf?dl=0) 
- 
+   
+## (WEEK 3)     
+
+**The Breadboard Exposed!**  
+![The breadboard exposed](https://www.safaribooksonline.com/library/view/building-wireless-sensor/780596807757/httpatomoreillycomsourceoreillyimages740388.png.jpg)  
+
   
