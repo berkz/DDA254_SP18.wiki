@@ -57,6 +57,9 @@ What is "interactive" vs "reactive" vs "participatory"?
 ## (WEEK 3)     
 
 **The Breadboard Exposed!**  
-![The breadboard exposed](https://www.safaribooksonline.com/library/view/building-wireless-sensor/780596807757/httpatomoreillycomsourceoreillyimages740388.png.jpg)  
+![The breadboard exposed](https://www.safaribooksonline.com/library/view/building-wireless-sensor/780596807757/httpatomoreillycomsourceoreillyimages740388.png.jpg)    
+  
+**Multiple LED Breadboard Layout Example**  
+[via SparkFun](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-4-driving-multiple-leds)
 
   
