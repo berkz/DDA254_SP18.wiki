@@ -61,5 +61,16 @@ What is "interactive" vs "reactive" vs "participatory"?
   
 **Multiple LED Breadboard Layout Example**  
 [via SparkFun](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-4-driving-multiple-leds)
-
+  
+**Lighting Up**   
+  
+Works by     
+[Jim Campbell](https://youtu.be/4x48aCX1uK8)  
+[Jenny Holzer](https://whitney.org/WatchAndListen/443)    
+[Raphael Lozano Hemmer](http://lozano-hemmer.com/videos/artwork/pulseroom_puebla_hd.mov)  
+[Random International](http://random-international.com/work/future-self/)  
+[Jesse Stiles](https://vimeo.com/6780904)  
+[Leo Villareal](https://www.youtube.com/watch?v=ML88Lf6D0PE)      
+[Leo + San Francisco Bay Bridge](https://youtu.be/kPY5IlxiEYk)  
+[Burj Khalifa](https://youtu.be/BE3ZnFJ1u9o)
   
