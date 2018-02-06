@@ -10,7 +10,9 @@ Here you can find the [class notes](https://github.com/berkz/DDA254_SP18/wiki/Cl
   
 And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).  
   
-[Product Recommendations](https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations).  
+[Product Recommendations](https://github.com/berkz/DDA254_SP18/wiki/Product-Recommendations).    
+  
+[Getting Started with GitHub](https://github.com/berkz/DDA254_SP18/wiki/Getting-Started-with-GitHub)  
 
 ### Assignments:  
 [Week 1 (1.16)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-1--(1.16))      
