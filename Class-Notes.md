@@ -74,3 +74,39 @@ Works by
 [Leo + San Francisco Bay Bridge](https://youtu.be/kPY5IlxiEYk)  
 [Burj Khalifa](https://youtu.be/BE3ZnFJ1u9o)
   
+
+## (WEEK 4)    
+  
+**Sensitive Sculptures**    
+_Sculptural objects responding to environmental data_      
+[Rearming the Spineless Opuntia](https://vimeo.com/24297635) (1999) by Amy Youngs     
+[Happiness Hat](https://youtu.be/y_umsd5FP5Y) (2009) by Lauren McCarthy    
+[Learning Machines](https://vimeo.com/189958441) (2016) by R. Luke DuBois   
+
+_+ Re-think / re-look at our previous examples,   
+using breath / voice / presence / movement / pulse as inputs._  
+  
+  
+  
+**Interactive Sculptures with Non-Human participants**     
+_Interactivity is not limited to human-machine!_  
+[Spider Haus Movies](http://www.kenrinaldo.com/portfolio/spider-haus-movies/) (2015) by Ken Rinaldo     
+[Mediated Encounters](http://www.kenrinaldo.com/portfolio/mediated-encounters) (1998) by Ken Rinaldo   
+[Botanicalls](https://youtu.be/mqzwru0sQY4)   (2008)    
+    
+
+**Sculptural Objects as Alternative Control Interfaces**  
+_Bikes and mannequins, + what else can be used as a control?_    
+[Legible Cities](https://youtu.be/61l7Y4MS4aU) (1988-1991) by Jeffrey Shaw       
+[Configuring the Cave](http://www.jeffreyshawcompendium.com/portfolio/configuring-the-cave/) (1996) by Jeffrey Shaw  
+ 
+  
+  
+
+**Plus a Couple Works by Former Students**  
+_All in their first semester of learning Arduino and Processing!_  
+[AuraFlora AFB1](https://youtu.be/6QGpT1OvI_g) (2012) by Frank  
+(Self-contained sculpture with Arduino, with various sensors and actuators.)
+  
+[Smile](https://vimeo.com/195739202) (2016) by Zsa Zsa  
+(Smile detection via camera creates audiovisual and kinetic output, using Arduino + Processing.)    
