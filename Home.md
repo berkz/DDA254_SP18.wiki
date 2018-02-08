@@ -22,4 +22,16 @@ And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).
 [Week 4b (2.8)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-4b-(2.8))   
 
   
-###  Class Repositories:       
+###  Class Repositories:     
+[Anthony](https://github.com/acavieles/Anthony)    
+[Heidy](https://github.com/heidyca/PC_Heidy)    
+[Holly](https://github.com/hadams30/PC_Holly)      
+[Jared](https://github.com/jaredlynchart/jaredlynchart)  
+[Krystal](https://github.com/KRYSTAELL1/PCH-KRYSTAL)    
+[Lauren](https://github.com/laudim/PC_Lau)      
+[Michael](https://github.com/mlee51/PC_Michael)    
+[Nae](https://github.com/callmemurdic/First-Repository)  
+[Tess](https://github.com/TessAdams/PC_TESS)  
+ 
+ 
+    
