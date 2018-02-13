@@ -28,7 +28,7 @@ Focus on the creative concept here, more than overwhelming technical complexity.
 _**Add proposals to GitHub as a new page called "midterm project proposal."**_   
 
 **IMPORTANT DATES**    
-* 2/21- Project proposals due      
+* 2/20- Project proposals due      
 * 3/1-  Project previews due    
 * 3/8-  Projects due / critiques / code due on GitHub      
   
