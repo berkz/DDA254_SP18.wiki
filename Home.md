@@ -19,7 +19,8 @@ And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).
 [Week 2 (1.23)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-2--(1.23))    
 [Week 3 (1.30)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-3-(1.30))  
 [Week 4a (2.6)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-4a-(2.6))   
-[Week 4b (2.8)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-4b-(2.8))   
+[Week 4b (2.8)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-4b-(2.8))     
+[Week 5 (2.13)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-5-(2.13))  
 
   
 ###  Class Repositories:     
