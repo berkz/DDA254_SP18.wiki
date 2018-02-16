@@ -109,4 +109,18 @@ _All in their first semester of learning Arduino and Processing!_
 (Self-contained sculpture with Arduino, with various sensors and actuators.)
   
 [Smile](https://vimeo.com/195739202) (2016) by Zsa Zsa  
-(Smile detection via camera creates audiovisual and kinetic output, using Arduino + Processing.)    
+(Smile detection via camera creates audiovisual and kinetic output, using Arduino + Processing.)      
+  
+  
+## (WEEK 5)      
+ 
+**Kinetic Sculptures**   
+  
+[Jean Tinguely](https://youtu.be/WaSGVAO-Ki8)  
+[Zimoun](http://www.zimoun.net)  
+[Robotic Church](https://vimeo.com/114296519)  
+[Tim Lewis](https://youtu.be/ZHUJGH35edg)     
+[Mat Collishaw](https://vimeo.com/8000487)  
+
+  
+
