@@ -14,6 +14,7 @@ Learning Processing:  http://learningprocessing.com
 Adafruit:  https://www.adafruit.com  
 Spark Fun:  https://www.sparkfun.com    
 Microcenter:  http://www.microcenter.com/  (has NYC store locations)    
+Tinkersphere:  http://tinkersphere.com (East Village)    
 Digi-Key:  http://www.digikey.com  
 Jameco:  http://www.jameco.com
 Mouser:  http://www.mouser.com      
