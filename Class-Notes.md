@@ -120,7 +120,10 @@ _All in their first semester of learning Arduino and Processing!_
 [Zimoun](http://www.zimoun.net)  
 [Robotic Church](https://vimeo.com/114296519)  
 [Tim Lewis](https://youtu.be/ZHUJGH35edg)     
-[Mat Collishaw](https://vimeo.com/8000487)  
+[Mat Collishaw](https://vimeo.com/8000487)    
+  
+## (WEEK 6)  
+  
+[Project Enclosure Ideas](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures) (from our friends at NYU)
 
   
-
