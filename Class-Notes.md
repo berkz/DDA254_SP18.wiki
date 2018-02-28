@@ -124,6 +124,22 @@ _All in their first semester of learning Arduino and Processing!_
   
 ## (WEEK 6)  
   
-[Project Enclosure Ideas](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures) (from our friends at NYU)
+[Project Enclosure Ideas](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures) (from our friends at NYU)  
+  
+## (WEEK 7)      
+ 
+**Soldering**     
+  
+[Soldering Stranded Wires Together](http://www.instructables.com/id/Soldering-wires-together/)    
+[Solering Headers, Components, etc](https://youtu.be/QKbJxytERvg)      
+[Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/)  
+[Moving from Breadboard to Perf Board](https://learn.adafruit.com/collins-lab-breadboards-and-perfboards?embeds=allow)   
 
+More Prototyping Tips from our Buds at ITP [here](https://vimeo.com/album/2801639/video/80390690) and [here](https://vimeo.com/album/2801639/video/79552841) and [here, on wire wrapping](https://vimeo.com/album/2801639/video/79552840).  
+  
+These [female/female jumpers](https://www.adafruit.com/product/1950) are helpful for extending wires without soldering.   
+For connecting stranded wire without soldering, one option is [wire nuts](https://www.homedepot.com/p/Gardner-Bender-Wire-Connector-Kit-22-6-AWG-570-Pieces-CK-570/205874695?MERCH=REC-_-rv_search_plp_rr-_-NA-_-205874695-_-N).    
+Another handy item is the [terminal block](https://www.adafruit.com/category/334).   
+  
+And, if you want to get really fancy, you can design your own [PCB](https://learn.sparkfun.com/tutorials/pcb-basics)!
   
