@@ -30,6 +30,6 @@ _**Add proposals to GitHub as a new page called "midterm project proposal."**_
 **IMPORTANT DATES**    
 * 2/20- Project proposals due      
 * 3/1-  Project previews due    
-* 3/8-  Projects due / critiques / code due on GitHub      
+* 3/8-  Projects due / critiques / code and documentation due on GitHub     
+* 3/29- Project Iteration #2 due (incorporating critique feedback) / final project documentation due on Wiki / code due   
   
-
