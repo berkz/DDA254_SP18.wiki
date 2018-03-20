@@ -141,5 +141,26 @@ These [female/female jumpers](https://www.adafruit.com/product/1950) are helpful
 For connecting stranded wire without soldering, one option is [wire nuts](https://www.homedepot.com/p/Gardner-Bender-Wire-Connector-Kit-22-6-AWG-570-Pieces-CK-570/205874695?MERCH=REC-_-rv_search_plp_rr-_-NA-_-205874695-_-N).    
 Another handy item is the [terminal block](https://www.adafruit.com/category/334).   
   
-And, if you want to get really fancy, you can design your own [PCB](https://learn.sparkfun.com/tutorials/pcb-basics)!
+And, if you want to get really fancy, you can design your own [PCB](https://learn.sparkfun.com/tutorials/pcb-basics)!  
+  
+## (WEEK 9)    
+  
+**Uncertain Sculptures / Unpredictable Machines**    
+  
+[Natalie Jeremijenko – Feral Robotic Dogs](https://vimeo.com/10075678)  
+[Ken Rinaldo – Autopoiesis](http://www.kenrinaldo.com/portfolio/autopoiesis)   
+[Marie Sester – Fear](http://www.sester.net/fear/)  
+[Victoria Bradbury- Witch Pricker](http://blurringartandlife.com/vb/witchPricker.html)    
+[Berkoy- Company](http://www.berkoy.com/company)     
+  
+**What are some strategies in creating uncertainty / unpredictability?**      
+* Concealing system components     
+* Adding in multiple controls— can’t read the control system as fast/easily
+* Adding more environmental controls— outside of the participant’s control
+* Randomness! -Strategic use of the random function
+* Creating system of rules / parameters / conditions to be figured out by participant  
+* Physical / environmental cueing: through spatial relations, lighting, audio, etc  
+* Generative content  
+* Multiple state systems  (see [this link](http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm) for various MSE diagrams)
+
   
