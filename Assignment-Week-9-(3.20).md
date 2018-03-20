@@ -1,5 +1,14 @@
 ### **Midterm Iteration**  
-Project Iteration #2 is due on Thursday, **3/29**. Iteration #2 should show substantial changes and refinement, incorporating feedback from the critique. Final project documentation— including code, still images, and video— is due on GitHub 3/29.
+Project Iteration #2 is due on Thursday, **3/29**. Iteration #2 should show substantial changes and refinement, incorporating feedback from the critique.   
+  
+**Final project documentation** is due to your GitHub wiki by 3/29.  
+Documentation needs to include the following:
+* link to your code  
+* embedded still images  
+* link to video   
+* a brief description of the concept  
+* a brief description of how it is working technically  
+* a brief description of changes from iteration #1 to #2  
 
 
 ### **Looking Forward: Research / Brainstorm**  
