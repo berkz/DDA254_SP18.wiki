@@ -156,7 +156,9 @@ And, if you want to get really fancy, you can design your own [PCB](https://lear
 **What are some strategies in creating uncertainty / unpredictability?**      
 * Concealing system components     
 * Adding in multiple controls— can’t read the control system as fast/easily
-* Adding more environmental controls— outside of the participant’s control
+* Adding more environmental controls— outside of the participant’s control   
+* Giving control to non-human participants (like Ken Rinaldo's spider movies and fish-controlled sculptures)     
+* Creating variation in multiple output behaviors
 * Randomness! -Strategic use of the random function
 * Creating system of rules / parameters / conditions to be figured out by participant  
 * Physical / environmental cueing: through spatial relations, lighting, audio, etc  
