@@ -164,5 +164,8 @@ And, if you want to get really fancy, you can design your own [PCB](https://lear
 * Physical / environmental cueing: through spatial relations, lighting, audio, etc  
 * Generative content  
 * Multiple state systems  (see [this link](http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm) for various MSE diagrams)
-
+  
+  
+**Troubleshooting Serial Communication**   
+[Sending / Receiving Between Arduino + Processing](https://www.dropbox.com/s/kziuck6wjxcbvon/dataTypes_reduced.pdf?dl=0)
   
