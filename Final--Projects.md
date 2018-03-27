@@ -10,7 +10,7 @@ The exhibition opens and closes on MAY 8, in the 5th floor Interactive Arts Soph
 **Projects must:**  
 * Use the Arduino microcontroller. 
 * Incorporate a sculptural object.  
-* Integrate a sensor that is new to the artist.
+* ~~Integrate a sensor that is new to the artist.~~ (Encouraged but no longer required)  
 * Function (work as intended).
 * Be reactive or interactive.
 * Exhibit creative risk: be bold with your concept!
