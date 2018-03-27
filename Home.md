@@ -22,7 +22,8 @@ And [resources](https://github.com/berkz/DDA254_SP18/wiki/Resources).
 [Week 4b (2.8)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-4b-(2.8))     
 [Week 5 (2.13)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-5-(2.13))   
 [Midterm Projects](https://github.com/berkz/DDA254_SP18/wiki/Midterm-Projects)  
-[Week 9 (3.20)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-9-(3.20))
+[Week 9 (3.20)](https://github.com/berkz/DDA254_SP18/wiki/Assignment-Week-9-(3.20))  
+[Final Projects](https://github.com/berkz/DDA254_SP18/wiki/Final--Projects)  
 
   
 ###  Class Repositories:     
