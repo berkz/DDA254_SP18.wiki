@@ -164,8 +164,21 @@ And, if you want to get really fancy, you can design your own [PCB](https://lear
 * Physical / environmental cueing: through spatial relations, lighting, audio, etc  
 * Generative content  
 * Multiple state systems  (see [this link](http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm) for various MSE diagrams)
-  
-  
+    
 **Troubleshooting Serial Communication**   
-[Sending / Receiving Between Arduino + Processing](https://www.dropbox.com/s/kziuck6wjxcbvon/dataTypes_reduced.pdf?dl=0)
+[Sending / Receiving Between Arduino + Processing](https://www.dropbox.com/s/kziuck6wjxcbvon/dataTypes_reduced.pdf?dl=0)  
+    
+
+## (WEEK 11)  
+  
+**Design Mission: Building an Atypical, Multi-sensor Game Controller**      
+  
+Beginning Precedent Research:    
+[Jacket Controller](https://youtu.be/yJt0NMxhweo)  
+[Breath Controller](https://youtu.be/vRPQzoGvmEA)    
+[Magnet Controller](https://youtu.be/GrskFz7CkYs)   
+[Plant Controller AKA "Botanicus Interacticus"](https://youtu.be/EcRSKEIucjk?list=PLiO6eCJVZylMvtQIw7J3p4B3DybWdFrQz)   
+[Open BCI](https://youtu.be/LZPZFeOOerA)    
+[Brain Opera, using Open BCI](https://creators.vice.com/en_us/article/eeg-brainwave-opera-hong-kong)      
+[The Ascent, using BCI](http://mssngpeces.com/directors/digital/yehuda-duenyas/the-ascent/)
   
