@@ -180,5 +180,7 @@ Beginning Precedent Research:
 [Plant Controller AKA "Botanicus Interacticus"](https://youtu.be/EcRSKEIucjk?list=PLiO6eCJVZylMvtQIw7J3p4B3DybWdFrQz)   
 [Open BCI](https://youtu.be/LZPZFeOOerA)    
 [Brain Opera, using Open BCI](https://creators.vice.com/en_us/article/eeg-brainwave-opera-hong-kong)      
-[The Ascent, using BCI](http://mssngpeces.com/directors/digital/yehuda-duenyas/the-ascent/)
+[The Ascent, using BCI](http://mssngpeces.com/directors/digital/yehuda-duenyas/the-ascent/)  
+  
+[Sample Code: sending 3 sensor values with "serial handshaking"](https://www.arduino.cc/en/Tutorial/SerialCallResponse )
   
