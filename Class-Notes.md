@@ -183,4 +183,10 @@ Beginning Precedent Research:
 [The Ascent, using BCI](http://mssngpeces.com/directors/digital/yehuda-duenyas/the-ascent/)  
   
 [Sample Code: sending 3 sensor values with "serial handshaking"](https://www.arduino.cc/en/Tutorial/SerialCallResponse )
+
+## (WEEK 12)   
+
+[What is a Breakout Board?](https://youtu.be/Ei7UY6lEoQ4)   
+[Using Arduino Libraries](https://www.arduino.cc/en/hacking/libraries)  
+[Capacitance Sensing Demo Code](https://github.com/berkz/CapSoundObjects)
   
