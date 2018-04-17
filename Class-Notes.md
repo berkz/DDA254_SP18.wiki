@@ -188,5 +188,20 @@ Beginning Precedent Research:
 
 [What is a Breakout Board?](https://youtu.be/Ei7UY6lEoQ4)   
 [Using Arduino Libraries](https://www.arduino.cc/en/hacking/libraries)  
-[Capacitance Sensing Demo Code](https://github.com/berkz/CapSoundObjects)
+[Capacitance Sensing Demo Code](https://github.com/berkz/CapSoundObjects)  
+  
+## (WEEK 13)    
+**Working with Higher Voltage Appliances + Mat Switches**    
+_Note: Working with High Voltage Can Be Dangerous! Consult with Someone with Electrical Expertise!_  
+  
+[On Relays](http://www.explainthatstuff.com/howrelayswork.html)  
+[Using a Relay with Arduino](https://youtu.be/Z-0tN2F088I)  
+[Using an Arduino to Control Multiple AC Lights and Appliances](https://makezine.com/projects/arduino-relays-high-voltage/)  
+[Or, Don't Mess with High Voltage, and Use an Off-The-Shelf Adapter Like This One](https://www.trossenrobotics.com/store/p/6437-PowerSwitch-Tail-II.aspx)    
+[Floor Mat Switch from Trossen](https://www.trossenrobotics.com/store/p/3508-Switch-Floor-Mat-14-Inches-x-30-Inches.aspx)    
+[Wiring Up Floor Mat Switch to Arduino](http://learn.robotgeek.com/getting-started/32-geekduino/121-floor-mat-switch-demo.html)  
+[Or Make Your Own: DIY Pressure Plate Switch](https://www.youtube.com/watch?v=c6RXu0pYUVI)  
+
+    
+  
   
