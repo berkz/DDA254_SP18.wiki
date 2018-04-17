@@ -191,7 +191,8 @@ Beginning Precedent Research:
 [Capacitance Sensing Demo Code](https://github.com/berkz/CapSoundObjects)  
   
 ## (WEEK 13)    
-**Working with Higher Voltage Appliances + Mat Switches**    
+**Working with Higher Voltage Appliances + Mat Switches**      
+
 _Note: Working with High Voltage Can Be Dangerous! Consult with Someone with Electrical Expertise!_  
   
 [On Relays](http://www.explainthatstuff.com/howrelayswork.html)  
