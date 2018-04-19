@@ -201,7 +201,18 @@ _Note: Working with High Voltage Can Be Dangerous! Consult with Someone with Ele
 [Or, Don't Mess with High Voltage, and Use an Off-The-Shelf Adapter Like This One](https://www.trossenrobotics.com/store/p/6437-PowerSwitch-Tail-II.aspx)    
 [Floor Mat Switch from Trossen](https://www.trossenrobotics.com/store/p/3508-Switch-Floor-Mat-14-Inches-x-30-Inches.aspx)    
 [Wiring Up Floor Mat Switch to Arduino](http://learn.robotgeek.com/getting-started/32-geekduino/121-floor-mat-switch-demo.html)  
-[Or Make Your Own: DIY Pressure Plate Switch](https://www.youtube.com/watch?v=c6RXu0pYUVI)  
+[Or Make Your Own: DIY Pressure Plate Switch](https://www.youtube.com/watch?v=c6RXu0pYUVI)   
+  
+  
+**RFID + NFC**          
+  
+[Smart Tattoos via MIT](http://duoskin.media.mit.edu)    
+[NFC Light Up Nails](https://youtu.be/UAPq7X-oMyc)      
+[NFC Implant Digital Art Gallery](https://youtu.be/XECHcbakMIg)   
+[iTea Installation](https://www.mediamatic.net/en/page/2564/itea)   
+[Disney Infinity- "Toys to Games"](https://youtu.be/ZAUJ-J5zhwk)   
+  
+[Using the Adafruit RFID/NFC PN532 Shield](https://learn.adafruit.com/adafruit-pn532-rfid-nfc)     
 
     
   
